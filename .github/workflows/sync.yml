@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: huggingface/hub-sync@v1
+      - uses: huggingface/hub-sync@v0.1.0
         with:
           github_repo_id: Layered-Labs/neiss-injury-data
           huggingface_repo_id: Layered-Labs/neiss-injury-data
